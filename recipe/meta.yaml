@@ -3,7 +3,7 @@
 
 package:
   name: r-dfms
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e61182019b302f334bdc040735dbc5f4c550e46975612885b82f401c33256f6d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
